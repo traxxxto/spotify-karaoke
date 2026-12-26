@@ -35,7 +35,7 @@ import {
 // ============================================================
 
 const CONFIG = {
-  SPOTIFY_CLIENT_ID: '1253e21fe567410c99a9eddeb94b4d35', // Your Spotify app's client ID
+  SPOTIFY_CLIENT_ID: '7ef1d7d08ea0492eb4190054ae180e56', // Your Spotify app's client ID
   REDIRECT_URI: window.location.origin + window.location.pathname,
   SCOPES: 'user-read-currently-playing user-read-playback-state user-modify-playback-state',
   // URL of your Cloudflare Worker lyrics proxy (leave empty to skip)
